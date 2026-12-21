@@ -1,5 +1,7 @@
 # pilu-xmpp
 
+<p align="center"><img src="docs/logo.png" width="180" alt="pilu-xmpp logo" /></p>
+
 Pure-Rust, zero-OpenSSL Enterprise Zero-Trust Anti-Fraud XMPP Server and Client integrating the Taiwan Wildlife PostgreSQL 19.0 Zero-Trust Trilogy:
 
 - **#20 hufu (台灣狐蝠)**: Hybrid post-quantum at-rest sealing (`hfu_seal` / `hfu_open`) and keyed BLAKE3 blind indexing (`hfu_blind_index`).
