@@ -1,3 +1,5 @@
+> **Renamed & Archived**: Following the rename of extension #22 to **黑翅鳶 (`heichiyuan`)**, this unified Zero-Trust XMPP system has been renamed to **鳶 XMPP (`yuan-xmpp`)** and moved to **[bunko666-cloud/yuan-xmpp](https://github.com/bunko666-cloud/yuan-xmpp)**.
+
 # pilu-xmpp
 
 <p align="center"><img src="docs/logo.png" width="180" alt="pilu-xmpp logo" /></p>
