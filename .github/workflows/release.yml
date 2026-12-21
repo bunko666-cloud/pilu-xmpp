@@ -68,6 +68,6 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release create "${GITHUB_REF_NAME}" artifacts/* \
+          gh release create "${GITHUB_REF_NAME}" artifacts/* --repo "${GITHUB_REPOSITORY}" \
             --title "pilu-xmpp ${GITHUB_REF_NAME}" \
             --notes "Pure-Rust zero-OpenSSL Enterprise Zero-Trust Anti-Fraud XMPP Server and Client integrating hufu, daguanjiu, and heimianpilu on PostgreSQL 19.0."
